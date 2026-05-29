@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build artifacts
+client/dist/
+client/build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary extraction scripts
+extract.py
+extract.js
+resume_content.txt
+
+# Contact inquiries (user data - should not be tracked)
+server/inquiries.json
+
+# Package lock files (optional - keep package-lock for reproducibility)
+# package-lock.json

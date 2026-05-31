@@ -1,15 +1,14 @@
 # Mohammad Manauwar Alam — Professional Profile App
 
-A modern, full-stack professional portfolio application built with **React** (Vite) and **Node.js** (Express), showcasing 14+ years of expertise in enterprise banking, microservices, and instant payment system integrations.
+A modern professional portfolio application built with **React** (Vite), showcasing 14+ years of expertise in enterprise banking, microservices, and instant payment system integrations.
 
 ## 🚀 Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
 | Frontend | React 19, Vite 8, Vanilla CSS (Glassmorphism) |
-| Backend | Node.js, Express.js |
 | Fonts | Google Fonts — Outfit & Inter |
-| Tooling | Concurrently, Nodemon |
+| Tooling | Vite |
 
 ## ✨ Features
 
@@ -26,32 +25,32 @@ A modern, full-stack professional portfolio application built with **React** (Vi
   - BANL Validation (Beneficiary Name Lookup)
   - Liquidity Management (Nostro Monitoring)
 - 📄 **Resume Viewer** — Preview and download `RESUME.pdf`
-- 📬 **Contact Form** — Submits messages to local backend API
+- 📬 **Contact Form** — Opens the user’s email client with a prefilled message
 
 ## 📁 Project Structure
 
 ```
 professional-profile-app/
-├── client/               # React (Vite) frontend
-│   ├── public/
-│   │   └── pic.jpg       # Profile picture
-│   └── src/
-│       ├── components/
-│       │   ├── Navbar.jsx
-│       │   ├── Hero.jsx
-│       │   ├── Experience.jsx
-│       │   ├── Skills.jsx
-│       │   ├── Projects.jsx
-│       │   ├── ResumeViewer.jsx
-│       │   ├── ContactForm.jsx
-│       │   └── Footer.jsx
-│       ├── App.jsx
-│       └── index.css
-├── server/               # Node.js (Express) backend
-│   ├── index.js          # API server
-│   ├── RESUME.pdf        # Resume file served statically
-│   └── pic.jpg           # Profile picture (static)
-├── package.json          # Root scripts (concurrently)
+├── public/
+│   ├── pic.jpg       # Profile picture
+│   └── RESUME.pdf    # Downloadable resume
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Experience.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   ├── ResumeViewer.jsx
+│   │   ├── ContactForm.jsx
+│   │   └── Footer.jsx
+│   ├── data/
+│   │   └── profileData.js
+│   ├── utils/
+│   │   └── agentLogic.js
+│   ├── App.jsx
+│   └── index.css
+├── package.json
 └── README.md
 ```
 
@@ -64,34 +63,24 @@ professional-profile-app/
 ### Installation
 
 ```bash
-# Install root dependencies
 npm install
-
-# Install all sub-project dependencies
-npm install --prefix client
-npm install --prefix server
 ```
 
 ### Running Locally
 
 ```bash
-# Start both frontend (Vite) and backend (Express) concurrently
 npm run dev
 ```
 
 | Service | URL |
 |---------|-----|
 | React Frontend | http://localhost:5173 |
-| Express API | http://localhost:5001 |
 
-### API Endpoints
+### Frontend-only behavior
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/profile` | Returns full structured profile JSON |
-| GET | `/static/RESUME.pdf` | Downloads PDF resume |
-| GET | `/static/pic.jpg` | Serves profile picture |
-| POST | `/api/contact` | Saves contact inquiries to `inquiries.json` |
+- All profile data is loaded directly in the React application.
+- Resume download is served from `/RESUME.pdf`.
+- Contact form uses a `mailto:` link to open the user’s email client.
 
 ## 👤 About
 
@@ -106,4 +95,4 @@ npm run dev
 
 ---
 
-*Built with ❤️ using React + Node.js*
+*Built with ❤️ using React + Vite*

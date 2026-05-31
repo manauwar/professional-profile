@@ -1,11 +1,8 @@
 # Dependencies
 node_modules/
-client/node_modules/
-server/node_modules/
 
 # Build artifacts
-client/dist/
-client/build/
+dist/
 
 # Environment files
 .env
@@ -28,11 +25,7 @@ Thumbs.db
 
 # Temporary extraction scripts
 extract.py
-extract.js
 resume_content.txt
-
-# Contact inquiries (user data - should not be tracked)
-server/inquiries.json
 
 # Package lock files (optional - keep package-lock for reproducibility)
 # package-lock.json

@@ -6,7 +6,7 @@ const profileData = {
     location: 'Dubai, UAE (Resident Visa)',
     email: 'engineer.manauwar@gmail.com',
     linkedin: 'https://linkedin.com/in/manauwar',
-    github: 'https://github.com/manauwar/professional-profile',
+    github: 'https://github.com/manauwar',
     resumeUrl: '/RESUME.pdf',
     avatarUrl: '/pic.jpg'
   },

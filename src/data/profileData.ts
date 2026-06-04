@@ -8,7 +8,8 @@ const profileData = {
     linkedin: 'https://linkedin.com/in/manauwar',
     github: 'https://github.com/manauwar',
     resumeUrl: '/RESUME.pdf',
-    avatarUrl: '/pic.jpg'
+    avatarUrl: '/pic.jpg',
+    phone: ''
   },
   professionalSummary:
     'Lead Software Engineer with 14+ years of experience designing and delivering enterprise-scale software solutions across Banking, Payments, Telecom, ERP, and eCommerce domains. Specialized in Java, Spring Boot, Node.js, Kafka, Microservices, Event-Driven Architecture, MongoDB, and cloud-native applications. Strong expertise in high-volume payment systems, secure API integrations, distributed systems, asynchronous processing, and production deployment.',

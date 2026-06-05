@@ -53,7 +53,7 @@ export default function Navbar(): JSX.Element {
     <nav className="navbar">
       <div className="container nav-container">
         <a href="#home" className="nav-logo" onClick={(e) => { e.preventDefault(); handleNavClick('home'); }}>
-          <span>Manauwar</span>Profile
+          <span>Manauwar's</span>Portfolio
         </a>
 
         <button 
